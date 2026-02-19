@@ -1,0 +1,106 @@
+{% extends "dashboard/dashboard.html" %}
+
+{% block title %}
+    <title>user dashboard</title>
+{% endblock title %}
+
+{% block tasks_table %}
+{% comment %} <!-- summary-section --> {% endcomment %}
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="bg-white p-5 rounded-md shadow-sm">
+            <h3 class="font-bold text-md mb-3">Today's Tasks</h3>
+            <div class="flex justify-between items-center">
+                <div class="flex gap-2 justify-start items-center">
+                    <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                    <span class="text-md">Complete Project Prosal</span>
+                </div>
+                <span class="text-gray-500 text-sm">High</span>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="flex gap-2 justify-start items-center">
+                    <div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+                    <span class="text-md">Review Team Update's</span>
+                </div>
+                <span class="text-gray-500 text-sm">Normal</span>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="flex gap-2 justify-start items-center">
+                    <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                    <span class="text-md">Prepare for client meeting</span>
+                </div>
+                <span class="text-gray-500 text-sm">Low</span>
+            </div>
+        </div>
+        <div class="bg-white p-5 rounded-md shadow-sm">
+            <h3 class="font-bold text-md mb-3">All Tasks</h3>
+            <div class="flex justify-between mb-2">
+                <div class="text-gray-500 font-semibold text-md">TASK TITLE</div>
+                <div class="text-gray-500 font-semibold text-md">PRIORITY</div>
+                <div class="text-gray-500 font-semibold text-md">TEAM</div>
+                <div class="text-gray-500 font-semibold text-md">CREATED AT</div>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="text-sm">
+                    <div class="flex gap-2 justify-start items-center">
+                        <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                        <span class="text-md">Test Low Task</span>
+                    </div>
+                </div>
+                <div class="bg-blue-100 font-semibold text-md px-1 rounded-md">
+                    <span class="text-blue-500 text-sm">Low</span>
+                </div>
+                <div class="flex -space-x-2">
+                    <div class="flex justify-center items-center bg-blue-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">CA</div>
+                    <div class="flex justify-center items-center bg-green-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">JS</div>
+                    <div class="flex justify-center items-center bg-yellow-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">B</div>
+                </div>
+                <div class="text-gray-400 text-sm">9 month's ago</div>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="text-sm">
+                    <div class="flex gap-2 justify-start items-center">
+                        <div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+                        <span class="text-md">Test Task</span>
+                    </div>
+                </div>
+                <div class="bg-gray-100 font-semibold text-md px-1 rounded-md">
+                    <span class="text-gray-500 text-sm">Normal</span>
+                </div>
+                <div class="flex -space-x-2">
+                    <div class="flex justify-center items-center bg-pink-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">CA</div>
+                    <div class="flex justify-center items-center bg-purple-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">JS</div>
+                    <div class="flex justify-center items-center bg-yellow-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">B</div>
+                </div>
+                <div class="text-gray-400 text-sm">9 month's ago</div>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="text-sm">
+                    <div class="flex gap-2 justify-start items-center">
+                        <div class="w-2 h-2 rounded-full bg-pink-500"></div>
+                        <span class="text-md">Test Low Task</span>
+                    </div>
+                </div>
+                <div class="bg-pink-100 font-semibold text-md px-1 rounded-md">
+                    <span class="text-pink-500 text-sm">High</span>
+                </div>
+                <div class="flex -space-x-2">
+                    <div class="flex justify-center items-center bg-blue-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">CA</div>
+                    <div class="flex justify-center items-center bg-green-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">JS</div>
+                    <div class="flex justify-center items-center bg-pink-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">B</div>
+                    <div class="flex justify-center items-center bg-yellow-500 text-white w-8 h-8 p-1
+                     rounded-full border-2">B</div>
+                </div>
+                <div class="text-gray-400 text-sm">9 month's ago</div>
+            </div>
+        </div>
+    </section>
+{% endblock tasks_table %}
