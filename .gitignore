@@ -1,2 +1,4 @@
 task_env/
 db.sqlite3
+_pycache_/
+node_modules/

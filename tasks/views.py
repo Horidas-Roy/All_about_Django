@@ -13,3 +13,9 @@ def managerDashboard(request):
 
 def userDashboard(request):
     return render(request,'dashboard/user-dashboard.html')
+
+def test(request):
+    context = {
+        "names":['Horidas','Milon','Roy']
+    }
+    return render(request,'test.html',context)
