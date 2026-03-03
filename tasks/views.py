@@ -19,3 +19,6 @@ def test(request):
         "names":['Horidas','Milon','Roy']
     }
     return render(request,'test.html',context)
+
+def create_task(request):
+    return render(request,"task_form.html")
